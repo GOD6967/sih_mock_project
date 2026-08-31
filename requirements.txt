@@ -1,6 +1,5 @@
-fastapi
-uvicorn
-python-multipart
+streamlit
 easyocr
-opencv-python
+opencv-python-headless
 Pillow
+numpy
