@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Screening</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <div class="container">
+        <header>
+            <h1>AI Document Screening <span>System</span></h1>
+            <p>Advanced OCR, Forgery Detection & Live Face Match</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-card">
+                    <h3>1. Upload ID Document</h3>
+                    <input type="file" id="docInput" accept="image/*" hidden>
+                    <label for="docInput" class="upload-btn">Choose Document</label>
+                    <div id="docPreview" class="preview"></div>
+                </div>
+                <div class="upload-card">
+                    <h3>2. Upload Live Selfie</h3>
+                    <input type="file" id="liveInput" accept="image/*" hidden>
+                    <label for="liveInput" class="upload-btn">Choose Selfie</label>
+                    <div id="livePreview" class="preview"></div>
+                </div>
+            </div>
+
+            <button id="verifyBtn" class="primary-btn" disabled>Run AI Verification</button>
+            <div id="loader" class="loader hidden"></div>
+
+            <div id="results" class="results-grid hidden">
+                <div class="result-card">
+                    <h3>OCR Data Extraction</h3>
+                    <div id="ocrResults"></div>
+                </div>
+                <div class="result-card">
+                    <h3>Document Validation</h3>
+                    <div id="validationResults"></div>
+                </div>
+                <div class="result-card">
+                    <h3>Tampering Detection (ELA)</h3>
+                    <div id="tamperingResults"></div>
+                    <img id="elaImage" class="ela-img hidden" alt="ELA Heatmap">
+                </div>
+                <div class="result-card">
+                    <h3>Face Verification</h3>
+                    <div id="faceResults"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
